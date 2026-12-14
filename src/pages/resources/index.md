@@ -7,6 +7,11 @@ layout: ../../layouts/MainLayout.astro
 
 We are pleased to list these book publications by members of the ACMS. ACMS members who authored a book are shown in **bold**. Any member who would like to have a recent book listed here is welcome to contact the [webmaster](mailto:acmsonlinewebmaster@gmail.com).
 
+**Mathematics: Exploring Beauty – Trinitarian Perspectives**  
+**James D. Nickel**, Sound Mind Press (2024), 428 pp.
+
+<hr />
+
 <img src="/media/Introduction_to_Discrete_Mathematics_via_Logic_and_Proof-199x300.jpg" alt="Introduction to Discrete Mathematics via Logic and Proof" style="float:left;margin:0 1rem 0.5rem 0;width:110px;" />
 
 **[Introduction to Discrete Mathematics via Logic and Proof](https://www.springer.com/us/book/9783030253578)**  
@@ -15,6 +20,13 @@ We are pleased to list these book publications by members of the ACMS. ACMS memb
 This textbook introduces discrete mathematics by emphasizing the importance of reading and writing proofs. Because it begins by carefully establishing a familiarity with mathematical logic and proof, this approach suits not only a discrete mathematics course, but can also function as a transition to proof. Its unique, deductive perspective on mathematical logic provides students with the tools to more deeply understand mathematical methodology—an approach that the author has successfully classroom tested for decades.
 
 <hr style="clear:both;" />
+
+**The Dance of Number** (four volumes)  
+**James D. Nickel**, Sound Mind Press (2018)
+
+A middle school and high school mathematics curriculum.
+
+<hr />
 
 <img src="/media/Shaping_a_Digital_World.jpg" alt="Shaping a Digital World" style="float:left;margin:0 1rem 0.5rem 0;width:110px;" />
 
@@ -158,6 +170,11 @@ Designed for the gifted self-learner who has completed Algebra I.
 **Andrew Hartley** (PPDI – Pharmaceutical Product Development, Inc.), Resource Publications (2007)
 
 <hr style="clear:both;" />
+
+**Mathematics: Is God Silent?**  
+**James D. Nickel**, Ross House Books (1990; 2nd ed. 2001)
+
+<hr />
 
 <img src="/media/Math_Postmodern.jpg" alt="Mathematics in a Postmodern Age" style="float:left;margin:0 1rem 0.5rem 0;width:110px;" />
 
